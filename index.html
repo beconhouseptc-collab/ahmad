@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PAK CHINA CYCLE STORE 🚲</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">PAK CHINA CYCLE STORE 🚲</div>
+
+<!-- WELCOME -->
+<div id="welcome" class="page blue active">
+  <h1 class="welcome-title">PAK CHINA CYCLE STORE</h1>
+  <p class="welcome-tagline">
+    Ride Smart • Ride Strong • Ride with Style
+  </p>
+
+  <p class="welcome-sub">
+    Premium Cycles for Kids, Adults & Racers  
+    Built for Comfort, Speed & Adventure
+  </p>
+
+  <button class="welcome-btn" onclick="goTo('login')"> 
+    GET STARTED
+  </button>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="page orange">
+  <h2>Login / Signup</h2>
+  <input placeholder="Name">
+  <input placeholder="Email">
+  <input type="password" placeholder="Password">
+  <button onclick="login()">Continue</button>
+</div>
+
+
+<!-- CATEGORIES -->
+<div id="categories" class="page white">
+  <h2>Select Category</h2>
+
+  <div class="grid">
+    <div class="card" onclick="openProduct('Big Tyres',10000,'images/baby cycle.jpg','images/big.jpg')">
+      Big<br>PKR 10,000
+    </div>
+   <div class="card" onclick="openProduct('Big Tyres',10000,'images/baby cycle.jpg','images/big.jpg')">
+      zaid<br>PKR 10,000
+    </div>
+    <div class="card" onclick="openProduct('Big Tyres',10000,'images/baby cycle.jpg','images/big.jpg')">
+      Big<br>PKR 10,000
+    </div>
+    <div class="card" onclick="openProduct('Kids Cycle',12000,'images/kids.jpg','images/kids 2.jpg')">
+      pakistani<br>PKR 12,000
+    </div>
+    <div class="card" onclick="openProduct('Super Fine',30000,'images/superfine 1.jpg','images/super 2.jpg')">
+      SUPER FINE<br>PKR 30,000
+    </div>
+    <div class="card" onclick="openProduct('Racer Big Tyres',80000,'images/racer.jpg','images/racer 2.jpg')">
+      RACER<br>PKR 80,000
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCT DETAIL -->
+<div id="product" class="page white">
+  <h2 id="pName"></h2>
+<button onclick="goTo('categories')">⬅ Back</button>
+  <div class="images">
+    <img id="img1" class="zoom">
+    <img id="img2" class="zoom">
+  </div>
+
+  <p id="pPrice"></p>
+  <p>3 Years Warranty</p>
+
+  <button onclick="goTo('payment')">Proceed to Payment</button>
+</div>
+
+<!-- PAYMENT -->
+<div id="payment" class="page orange">
+  <h2>Select Payment Method</h2>
+  <button onclick="goTo('payform')">JazzCash</button>
+  <button onclick="goTo('payform')">EasyPaisa</button>
+  <button onclick="goTo('payform')">Meezan Bank</button>
+</div>
+
+<!-- PAYMENT FORM -->
+<div id="payform" class="page orange">
+  <input placeholder="Account / Phone Number">
+  <input placeholder="Amount">
+  <button onclick="goTo('screenshot')">Pay</button>
+</div>
+
+<!-- SCREENSHOT -->
+<div id="screenshot" class="page white">
+  <h2>Upload Payment Screenshot</h2>
+  <input type="file">
+  <button onclick="goTo('delivery')">Continue</button>
+</div>
+
+<!-- DELIVERY -->
+<div id="delivery" class="page white">
+  <h1>Delivery Details</h1>
+  <p>Charges: PKR 1000</p>
+  <p>Time: 1–2 Weeks</p>
+  <p>Cities: Gujranwala, Gujrat, Lahore, Daska</p>
+  <button onclick="goTo('shop')">Confirm</button>
+</div>
+
+<!-- SHOP -->
+<div id="shop" class="page white">
+  
+   <h1>Shop Details</h1>
+  <h2>Cotact on 0321-4276661</h2>
+  <img src="download.jpg" alt="Thank You">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
